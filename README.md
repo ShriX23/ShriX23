@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 I’m currently a BTech IT student <br>🤝 I’m looking to collaborate on Projects<br>🚀 I’m looking for opportunities in Web development & Data Visualization projects<br>📚 I’m currently learning NLP, Web Development (HTML, PHP, MySQL)<br>💬 Ask me about Java basics, Data Visualization<br>⚡ Fun fact: I enjoy building  projects and exploring new tech
+🎓 I’m currently a BTech IT(Data Analytics) student <br>🤝 I’m looking to collaborate on Projects<br>🚀 I’m looking for opportunities in Web development,Data Visualization projects, Data Analysis Projects<br>📚 I’m currently learning NLP, Web Development,MLOps (HTML, PHP, MySQL)<br>💬 Ask me about Java basics, Data Visualization<br>⚡ Fun fact: I enjoy building and exploring new tech
 
 
 ## 🌐 Socials:
